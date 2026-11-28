@@ -1,5 +1,6 @@
 +++
 title = "Freestyle or Racing?"
+description = "As a new FPV pilot I compare racing and freestyle, from how hard the DRL simulator's Drone Park track is to what being fast really means."
 date = 2020-04-26T22:15:46+08:00
 tags = ["fpv, drone, quadcopter, hobby, racing, freestyle, DRL, VRL, simulator"]
 +++

@@ -1,5 +1,6 @@
 +++
 title = "It has been a long time"
+description = "What I learned building my own 5-inch 6S FPV quads, including wiring, configuration and troubleshooting electronics on high-powered builds."
 date = 2021-05-31T00:09:39+08:00
 tags = ["fpv, drone, micro, mini, 3-inch, quadcopter, hobby, racing, freestyle, 5-inch, switchback, wind, electronics, esc, flight-controller, hglrc"]
 +++

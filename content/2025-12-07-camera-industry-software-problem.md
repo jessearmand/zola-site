@@ -1,5 +1,6 @@
 +++
 title = "Camera Industry's Software Problem: A Lens from the Codebase"
+description = "Years of working with Insta360 and DJI SDKs left me asking why great camera hardware ships with weak software, and what an open 360° standard would need."
 date = 2025-12-07T00:00:00+08:00
 tags = ["cameras", "software", "SDK", "360 cameras", "DJI", "Insta360", "robotics", "machine vision", "AI"]
 +++

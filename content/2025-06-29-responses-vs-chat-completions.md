@@ -1,5 +1,6 @@
 +++
 title = "Streaming APIs: OpenAI's Responses vs. Chat Completions"
+description = "I moved my site's chat from OpenAI's chat completions API to the responses API for built-in web search, and compare how the two stream Server-Sent Events."
 date = 2025-06-29T11:00:00+08:00
 +++
 

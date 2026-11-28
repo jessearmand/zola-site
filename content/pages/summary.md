@@ -1,5 +1,6 @@
 +++
 title = "Summary of every posts written here"
+description = "A chronological summary of the posts on this blog, from FPV drones in 2020 to language models, software and building chat on a static site."
 date = 2025-06-15T10:00:00+08:00
 path = "summary"
 +++
