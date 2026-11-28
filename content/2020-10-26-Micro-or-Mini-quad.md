@@ -1,5 +1,6 @@
 +++
 title = "Micro or Mini quad?"
+description = "Why I fly 3-inch quads, why more pilots are going micro and mini, and how mixed metric and imperial sizing makes FPV specs confusing."
 date = 2020-10-26T00:37:57+08:00
 tags = ["fpv, drone, micro, 3-inch, quadcopter, hobby, racing, freestyle, DRL, VRL, simulator, electronics"]
 +++

@@ -10,6 +10,18 @@
     <title>{% block title %}{{ config.title }} &middot; {{ config.description }}{% endblock title %}</title>
     <meta name="description" content="{% block description %}{{ config.description }}{% endblock description %}" />
     <link rel="shortcut icon"  href="{{ get_url(path="favicon.ico") | safe }}" />
+    {% block canonical -%}
+      {%- if page?.permalink -%}
+        <link rel="canonical" href="{{ page.permalink | safe }}" />
+      {%- elif section?.permalink -%}
+        <link rel="canonical" href="{{ section.permalink | safe }}" />
+      {%- else -%}
+        <link rel="canonical" href="{{ config.base_url | safe }}/" />
+      {%- endif -%}
+    {%- endblock canonical %}
+    {% if page?.extra?.noindex or section?.extra?.noindex -%}
+      <meta name="robots" content="noindex" />
+    {%- endif %}
     <link rel="alternate" type="application/atom+xml" title="RSS" href="{{ get_url(path="atom.xml") | safe }}">
 
     {% set data = load_data(path="public/style.css", format="plain") -%}

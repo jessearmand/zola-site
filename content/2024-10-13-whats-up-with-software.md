@@ -1,5 +1,6 @@
 +++
 title = "What's happening with software?"
+description = "Looking at where software runs and how it changed, I speculate that AI-generated interfaces and agents are the next shift in how people use software."
 date = 2024-10-13T14:33:26+08:00
 tags = ["software", "artificial intelligence", "AI", "speculation"]
 +++

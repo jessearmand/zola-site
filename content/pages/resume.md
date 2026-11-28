@@ -1,5 +1,6 @@
 +++
 title = "Resume"
+description = "My resume: Senior Software Engineer in Singapore with iOS, AR, 360 camera and vision model work, plus earlier iOS roles."
 date = 2025-07-06T18:04:00+08:00
 path = "resume"
 +++

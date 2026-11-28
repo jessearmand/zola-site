@@ -1,10 +1,10 @@
 {% extends "index.html" %}
 
 {% block title %}{{ section.title }} &middot; {{ config.title }}{% endblock title %}
-{% block description %}{{ section.description | default(value=config.description) }}{% endblock description %}
+{% block description %}{% if section.description %}{{ section.description }}{% else %}{{ config.description }}{% endif %}{% endblock description %}
 
 {% block ogtitle %}{{ section.title }}{% endblock ogtitle %}
-{% block ogdesc %}{{ section.description | default(value=config.description) }}{% endblock ogdesc %}
+{% block ogdesc %}{% if section.description %}{{ section.description }}{% else %}{{ config.description }}{% endif %}{% endblock ogdesc %}
 {% block ogurl %}{{ section.permalink | safe }}{% endblock ogurl %}
 
 {% block content %}

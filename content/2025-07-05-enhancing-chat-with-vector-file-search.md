@@ -1,5 +1,6 @@
 +++
 title = "Enhancing Chat with Vector File Search"
+description = "Adding OpenAI file search to my site's chat so it can answer from my blog posts and not only my resume, and how I set up the vector store."
 date = 2025-07-05T14:30:00+08:00
 tags = ["openai", "vector search", "file search", "chat", "AI", "LLM"]
 +++

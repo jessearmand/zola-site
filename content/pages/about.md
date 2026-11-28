@@ -1,5 +1,6 @@
 +++
 title = "About Me"
+description = "I'm a self-taught software engineer from a computer and control systems background, working on iOS since 2008 and now at Screening Eagle in Singapore."
 date = 2025-06-12T23:46:00+08:00
 path = "about"
 +++

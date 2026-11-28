@@ -1,5 +1,6 @@
 +++
 title = "Why Language?"
+description = "Why the Transformer architecture behind GPT is powerful, what language means for human and artificial intelligence, and how that led me toward generative AI."
 date = 2023-04-16T15:37:00+08:00
 tags = ["human, condition, artificial, intelligence, agi, life, sentient, aliens, gpt, transformer, neural-network, attention, language, LLM"]
 +++

@@ -1,5 +1,6 @@
 +++
 title = "How much do you grok?"
+description = "Prompted by gwern's essay on catapulting, I describe how people grok a subject by growing a tree of ideas one node at a time, and what that means for LLMs."
 date = 2026-07-24T17:51:00+08:00
 tags = ["grokking", "learning", "LLM", "agents", "rust", "gwern", "essays", "codebase"]
 +++

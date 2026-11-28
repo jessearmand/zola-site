@@ -1,5 +1,6 @@
 +++
 title = "Dual-Stream LLM Responses: Adding Live Search to a Static Site Chat"
+description = "How I added a second, live web search answer to my Zola chat, streaming two model responses over one connection, and the client-side race conditions it caused."
 date = 2025-06-15T10:00:00+08:00
 tags = ["zola", "serverless", "streaming", "AI", "LLM", "live search", "race conditions"]
 +++

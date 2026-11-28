@@ -1,5 +1,6 @@
 +++
 title = "How to Add a Chat Interface to Zola Static Site Generator"
+description = "A walkthrough of adding an AI chat interface to a Zola static site, using a serverless function to call an LLM securely and answer questions about my resume."
 date = 2025-06-08T23:11:31+08:00
 tags = ["zola", "static site generator", "chat interface", "AI", "LLM"]
 +++
