@@ -35,7 +35,7 @@ This is a Zola static site with an AI-powered chat feature deployed on Vercel.
 **Static Site (Zola)**
 - `config.toml` - Site configuration, theme settings, and feature flags
 - `content/` - Markdown blog posts with TOML front matter (date-prefixed filenames)
-- `templates/chat.html` - Custom template extending `index.html` for the chat page
+- `templates/chat.html` - Custom template extending `page.html` for the chat page
 - `templates/index.html`, `page.html`, `404.html`, `sass/style.scss` - Vendored from the lightspeed theme (MIT, `LICENSE-lightspeed.md`) and ported to Tera v2; upstream does not support Zola 0.23
 - `templates/components.html` - Tera components (`youtube`, `post_in_list`). Zola 0.23 removed shortcodes and macros: call components from markdown as `{{ <youtube id="..." /> }}`
 - `vercel.json` serves `/atom.xml` as `application/atom+xml; charset=utf-8`. Without the charset, readers and Cloudflare's crawler decode it as Latin-1

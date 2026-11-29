@@ -34,7 +34,7 @@
       {%- endif %}
       <meta property="og:title" content="{% block ogtitle %}{{config.title}}{% endblock ogtitle %}">
       <meta property="og:description" content="{% block ogdesc %}{{config.description}}{% endblock ogdesc %}">
-      <meta property="og:url" content="{% block ogurl %}{{config.base_url | safe }}{% endblock ogurl %}">
+      <meta property="og:url" content="{% block ogurl %}{{config.base_url | safe }}/{% endblock ogurl %}">
       <meta property="og:image" content="{% block ogimage %}{% if config.extra.ogimage %}{{ get_url(path=config.extra.ogimage) | safe }}{% endif %}{% endblock ogimage %}">
 
       {% if page?.date -%}
@@ -62,7 +62,7 @@
       {% block header %}
       <header role="banner">
         <h3 style="margin-top:0;">
-          <a href="{{ config.base_url | safe }}" title="Home">{{ config.title }}</a>
+          <a href="{{ config.base_url | safe }}/" title="Home">{{ config.title }}</a>
           <br /><small>{{ config.description }}</small>
         </h3>
       </header>

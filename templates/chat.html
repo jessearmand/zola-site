@@ -1,14 +1,11 @@
-{% extends "index.html" %}
-
-{% block title %}{{ page.title }} &middot; {{ config.title }}{% endblock title %}
-{% block description %}{% if page.description %}{{ page.description }}{% else %}{{ config.description }}{% endif %}{% endblock description %}
+{% extends "page.html" %}
 
 {% block content %}
 <article>
   <h1>{{ page.title }}</h1>
 
   {% if page.date %}
-    <p style="font-size:90%;">Posted on <time datetime="{{ page.date | date(format="%Y-%m-%dT%H:%M:%S%z") }}">{{ page.date | date(format="%B %d, %Y") }}</time></p>
+    <p style="font-size:90%;">Posted on <time datetime="{{ page.date | date(format="%Y-%m-%dT%H:%M:%S%:z") }}">{{ page.date | date(format="%B %d, %Y") }}</time></p>
   {% endif %}
 
   {{ page.content | safe }}
