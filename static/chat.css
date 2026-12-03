@@ -1,5 +1,5 @@
-/* Chat widget on /chat. Kept out of the theme's sass pipeline so the theme
-   submodule stays untouched. */
+/* Chat widget on /chat. Loaded only on the chat page, separate from
+   sass/style.scss. */
 
 .chat-panel {
   margin-top: 2rem;
