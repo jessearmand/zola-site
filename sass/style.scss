@@ -1,3 +1,6 @@
+/* Vendored from the lightspeed theme (MIT, see LICENSE-lightspeed.md and VENDORED-lightspeed.md).
+   Upstream: https://github.com/carpetscheme/lightspeed @ 5cfac20985395bde37b4860b521e674b43842238 */
+
 html,
 body {
 	background: #fffaf7;
@@ -63,4 +66,13 @@ img {
 	min-width: 3ch;
 	text-align: right;
 	opacity: 0.8;
+}
+
+/* Site override: expand main content column to ~75% viewport width on desktop
+   (capped at 100rem / 1600px on ultra-wide displays) while keeping mobile
+   layout unchanged. */
+@media (min-width: 64rem) {
+	main {
+		max-width: min(75vw, 100rem);
+	}
 }
