@@ -16,8 +16,6 @@ const ignorePatterns = [
   // Tera templates: `{{ ... }}` inside attributes is not valid HTML, so oxfmt
   // fails to parse them and oxlint has nothing to say about them.
   "templates/**",
-  // Theme submodule — not ours to reformat.
-  "themes/**",
   // Blog posts are the product, not source. Reformatting them would also
   // change every file's SHA-256, which is what setup_file_search.py uses for
   // change detection — a whitespace pass would re-upload the whole corpus.
