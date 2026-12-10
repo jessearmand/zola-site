@@ -14,6 +14,6 @@
     // Production imports keep the `.js` specifiers Vercel and NodeNext expect.
     "allowImportingTsExtensions": true
   },
-  "include": ["api/**/*.ts", "lib/**/*.ts"],
+  "include": ["api/**/*.ts", "lib/**/*.ts", "scripts/generate-resume-typst.ts"],
   "exclude": ["node_modules"]
 }

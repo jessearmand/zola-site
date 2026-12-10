@@ -9,4 +9,4 @@ template = "chat.html"
 noindex = true
 +++
 
-This page allows you to ask questions about my resume or my background without my online presence.
+This page allows you to ask questions about my resume or my background without my online presence. If you would rather read or download the full version, you can view [my resume](/resume/).
