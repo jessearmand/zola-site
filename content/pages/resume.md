@@ -10,7 +10,7 @@ Jesse Armand Iswaraputra
 Contact Information
 
 email: jesse@jessearmand.com  
-github: http://github.com/jessearmand  
+github: [github.com/jessearmand](https://github.com/jessearmand)
 
 **Career**
 
