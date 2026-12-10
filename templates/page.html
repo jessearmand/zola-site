@@ -16,7 +16,14 @@
 
 {% block content %}
 <article>
+  {% if page.path == "/resume/" %}
+  <div class="page-header">
+    <h1>{{ page.title }}</h1>
+    <a class="resume-pdf-link" href="/resume.pdf">Download PDF</a>
+  </div>
+  {% else %}
   <h1>{{ page.title }}</h1>
+  {% endif %}
 
   {% if page.date %}
     <p style="font-size:90%;">Posted on <time datetime="{{ page.date | date(format="%Y-%m-%dT%H:%M:%S%:z") }}">{{ page.date | date(format="%B %d, %Y") }}</time></p>
