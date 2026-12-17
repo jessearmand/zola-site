@@ -6,11 +6,21 @@
       "maxDuration": 60
     }
   },
+  "redirects": [
+    {
+      "source": "/:path((?!api(?:/|$)|\\.well-known(?:/|$)|_vercel(?:/|$))(?:[^/]+/)*[^/.]+)",
+      "destination": "/:path/",
+      "statusCode": 301
+    }
+  ],
   "headers": [
     {
       "source": "/atom.xml",
       "headers": [
-        { "key": "Content-Type", "value": "application/atom+xml; charset=utf-8" }
+        {
+          "key": "Content-Type",
+          "value": "application/atom+xml; charset=utf-8"
+        }
       ]
     }
   ]
